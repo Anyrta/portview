@@ -61,7 +61,7 @@ go install github.com/Anyrta/portview@v1.0.1
 ```bash
 git clone https://github.com/Anyrta/portview.git
 cd portview
-go build -o portview ./cmd/portview
+go build -o portview .
 ```
 
 ---
@@ -141,9 +141,8 @@ PortView follows a clean, modular Go layout separated by single responsibility:
 
 ```text
 portview/
-├── cmd/
-│   └── portview/
-│       └── main.go          # Thin CLI entry point
+├── assets/
+│   └── portview-banner.jpg
 ├── internal/
 │   ├── cli/
 │   │   ├── args.go          # Flag parsing, validation & reorderArgs
@@ -161,6 +160,7 @@ portview/
 │   │   └── writer.go        # JSON, CSV & TXT exporters
 │   └── logger/
 │       └── logger.go        # CLI banner, thread-safe logs & progress bar
+├── main.go                  # Thin CLI entry point
 ├── go.mod
 ├── README.md
 └── LICENSE
