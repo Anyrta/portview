@@ -14,7 +14,7 @@ const Banner = `
  | |_) / _ \| '__| __\ \ / /| |/ _ \ \ /\ / /
  |  __/ (_) | |  | |_ \ V / | |  __/\ V  V /
  |_|   \___/|_|   \__| \_/  |_|\___| \_/\_/
-                                  v0.1
+                                  v1.0.1
   <([::])> Multi-threaded TCP/UDP scanner & banner grabber.
 `
 
