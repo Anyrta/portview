@@ -47,13 +47,13 @@
 Ensure Go **1.22+** is installed and `$(go env GOPATH)/bin` is in your `PATH`.
 
 ```bash
-go install github.com/Anyrta/portview/cmd/portview@latest
+go install github.com/Anyrta/portview@latest
 ```
 
 To install a specific release:
 
 ```bash
-go install github.com/Anyrta/portview/cmd/portview@v1.0.0
+go install github.com/Anyrta/portview@v1.0.1
 ```
 
 ### Build from Source
