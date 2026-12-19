@@ -1,4 +1,4 @@
-# PortView (Port Scanner)
+# PortView (Go)
 
 > Multi-threaded TCP/UDP scanner & banner grabber with CIDR support and clean retro monochrome CLI output. Zero external dependencies.
 
@@ -13,8 +13,35 @@ git clone https://github.com/Anyrta/portview.git
 cd portview
 go build -o portview ./cmd/portview
 
-# or
+# atau install langsung via go install:
 go install github.com/Anyrta/portview/cmd/portview@latest
+```
+
+## Project Structure
+
+```text
+portview/
+├── cmd/portview/main.go        # Thin entry point
+├── internal/
+│   ├── cli/
+│   │   ├── args.go             # Flag parsing & reorderArgs
+│   │   └── runner.go           # Scan workflow orchestration
+│   ├── target/
+│   │   ├── target.go           # Target expansion, file/stdin reader, CIDR
+│   │   └── ports.go            # Port list/range parser & top ports
+│   ├── scanner/
+│   │   ├── types.go            # Shared structs & config
+│   │   ├── scanner.go          # Goroutine worker pool
+│   │   ├── tcp.go              # TCP probe & banner grabber
+│   │   ├── udp.go              # UDP probe
+│   │   └── services.go         # Common port-to-service map
+│   ├── output/
+│   │   └── writer.go           # JSON, CSV, TXT exporter
+│   └── logger/
+│       └── logger.go           # CLI banner, logs & progress bar
+├── go.mod
+├── README.md
+└── LICENSE
 ```
 
 ## Usage

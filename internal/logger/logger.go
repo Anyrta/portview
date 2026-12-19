@@ -6,7 +6,7 @@ import (
 	"sync"
 )
 
-const Version = "0.1.1"
+const Version = "0.1"
 
 const Banner = `
   ____            _ __     ___
@@ -14,7 +14,7 @@ const Banner = `
  | |_) / _ \| '__| __\ \ / /| |/ _ \ \ /\ / /
  |  __/ (_) | |  | |_ \ V / | |  __/\ V  V /
  |_|   \___/|_|   \__| \_/  |_|\___| \_/\_/
-                                  v0.1.1 by Anyrta
+                                  v0.1
   <([::])> Multi-threaded TCP/UDP scanner & banner grabber.
 `
 
