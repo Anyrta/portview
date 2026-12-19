@@ -1,4 +1,4 @@
-portview
+/portview
 *.exe
 *.out
 dist/
