@@ -1,3 +1,3 @@
-module github.com/Anyrta7/portview
+module github.com/Anyrta/portview
 
 go 1.22

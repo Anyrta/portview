@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Anyrta7/portview/internal/logger"
+	"github.com/Anyrta/portview/internal/logger"
 )
 
 var TopPorts = []int{

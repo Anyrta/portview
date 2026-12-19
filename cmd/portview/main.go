@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Anyrta7/portview/internal/logger"
-	"github.com/Anyrta7/portview/internal/scanner"
+	"github.com/Anyrta/portview/internal/logger"
+	"github.com/Anyrta/portview/internal/scanner"
 )
 
 // reorderArgs moves all flags before positional arguments so that Go's standard
