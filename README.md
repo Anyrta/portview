@@ -9,12 +9,12 @@
 ## Build & Install
 
 ```bash
-git clone https://github.com/Anyrta7/portview.git
+git clone https://github.com/Anyrta/portview.git
 cd portview
 go build -o portview ./cmd/portview
 
 # or
-go install github.com/Anyrta7/portview/cmd/portview@latest
+go install github.com/Anyrta/portview/cmd/portview@latest
 ```
 
 ## Usage
